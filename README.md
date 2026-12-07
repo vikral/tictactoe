@@ -4,15 +4,15 @@ A neon-themed tic tac toe game with local multiplayer and an unbeatable CPU oppo
 
 ## Play online
 
-Once GitHub Pages is enabled, the game will be available at **[vikral.github.io/tictactoe](https://vikral.github.io/tictactoe/)**.
+The game is live on GitHub Pages: **[Play Neon Noughts](https://vikral.github.io/tictactoe/)**.
 
 ## Run locally
 
 Open `index.html` in a browser.
 
-## Publish with GitHub Pages
+## Hosting
 
-In the repository, open [Settings → Pages](https://github.com/vikral/tictactoe/settings/pages). Under **Build and deployment**, select **Deploy from a branch**, choose **main** and **/(root)**, then click **Save**. GitHub will publish the game at the link above; future pushes to `main` will update it automatically.
+The site is hosted with GitHub Pages. Updates pushed to `main` are published automatically.
 
 ## Play
 
