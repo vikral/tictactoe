@@ -208,6 +208,8 @@ h1 span { color: var(--cyan); text-shadow: 0 0 35px rgba(102,242,223,.2); }
   min-height: 54px; display: flex; align-items: center; justify-content: space-between;
   border-top: 1px solid rgba(255,255,255,.07); color: #656276; font-size: 9px; letter-spacing: .11em;
 }
+.footer__link { color: #a9a6ba; text-decoration: none; transition: color .2s; }
+.footer__link:hover { color: var(--cyan); }
 .footer__sparkle { color: var(--pink); font-size: 15px; }
 
 @keyframes x-in-one { from { transform: rotate(45deg) scaleX(0); } to { transform: rotate(45deg) scaleX(1); } }

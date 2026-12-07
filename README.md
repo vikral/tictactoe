@@ -19,3 +19,7 @@ The site is hosted with GitHub Pages. Updates pushed to `main` are published aut
 - Choose **VS FRIEND** for two players or **VS CPU** to play against the computer.
 - Use **NEW ROUND** to clear the board and keep the scores, or **RESET SCORE** to start a fresh match.
 - Toggle sound using the speaker button. X and O have different move sounds.
+
+## Credits
+
+Made by [Vikral](https://vikral.netlify.app).
