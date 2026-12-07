@@ -2,13 +2,17 @@
 
 A neon-themed tic tac toe game with local multiplayer and an unbeatable CPU opponent. It is built with plain HTML, CSS, and JavaScript, so there is no install or build step.
 
+## Play online
+
+Once GitHub Pages is enabled, the game will be available at **[vikral.github.io/tictactoe](https://vikral.github.io/tictactoe/)**.
+
 ## Run locally
 
 Open `index.html` in a browser.
 
-## Deploy to Netlify
+## Publish with GitHub Pages
 
-Connect this GitHub repository to Netlify and leave the build command empty. Set the publish directory to `.`. The included `netlify.toml` already provides these settings, so Netlify can detect them automatically.
+In the repository, open [Settings → Pages](https://github.com/vikral/tictactoe/settings/pages). Under **Build and deployment**, select **Deploy from a branch**, choose **main** and **/(root)**, then click **Save**. GitHub will publish the game at the link above; future pushes to `main` will update it automatically.
 
 ## Play
 
